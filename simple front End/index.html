@@ -30,7 +30,7 @@
             margin-bottom: 20px;
             border-radius: 8px;
             border: 1px solid #ddd;
-            box-sizing: border-box; /* عشان الـ padding ما يخرجش بره */
+            box-sizing: border-box; 
         }
         button {
             width: 100%;
@@ -79,7 +79,6 @@
             resultDiv.textContent = "Shortening... 🚀";
 
             try {
-                // تأكد إن العنوان ده مطابق للي شغال في Visual Studio
                 const response = await fetch("https://localhost:7052/api/Url/shorten", {
                     method: "POST",
                     headers: {
@@ -92,7 +91,6 @@
                 console.log("Response data:", data);
 
                 if (response.ok) {
-                    // بنقرأ الـ Property سواء بدأت بحرف كبير أو صغير لضمان الشغل
                     const finalUrl = data.shortUrl || data.ShortUrl;
                     resultDiv.innerHTML = `<strong>Done! </strong> <a href="${finalUrl}" target="_blank">${finalUrl}</a>`;
                 } else {
