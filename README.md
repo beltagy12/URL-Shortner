@@ -196,7 +196,7 @@ Faculty of Computers and Information
 
 ---
 
-## ⭐ Notes
+##  Notes
 
 This project was built for learning purposes to practice:
 
